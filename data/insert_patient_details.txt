@@ -1,0 +1,12 @@
+INSERT INTO `bvari_db`.`patients` (
+    `patient_id`,
+    `first_name`,
+    `last_name`,
+    `gender`,
+    `street_address`,
+    `city`,
+    `state`,
+    `zip_code`,
+    `phone`
+)
+VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s);

@@ -1,0 +1,5 @@
+INSERT INTO `bvari_db`.`patient_diagnosis` (
+    `patient_id`,
+    `diagnosis`
+)
+VALUES (%s, %s);
