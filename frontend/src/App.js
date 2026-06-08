@@ -36,7 +36,7 @@ function App() {
       if (formData.last_name) params.append('last_name', formData.last_name);
       if (formData.state) params.append('state', formData.state);
       
-      // Handle array data for genes (e.g., "BRCA1, TP53" -> append 'genes' multiple times)
+      // Handle array data for genes
       if (formData.genes) {
         formData.genes.split(',')
           .map(g => g.trim())
